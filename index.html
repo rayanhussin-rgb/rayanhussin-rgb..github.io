@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | Web Systems & Tech</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="custom-cursor"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">&lt;Dev.Core/&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#goals">Goals</a></li>
+                <li><a href="#contact">Terminal</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="about" class="hero-section">
+        <div class="hero-container">
+            <div class="glass-card main-profile-card" data-tilt>
+                <div class="profile-header">
+                    <div class="avatar-wrapper">
+                        <div class="pulse-ring"></div>
+                    </div>
+                    <div class="profile-title">
+                        <h1>Hi, I'm <span class="neon-text">[Rayan Hussin]</span></h1>
+                        <h3 class="typing-text-container">I am a <span id="typing-text"></span><span class="cursor-blink">|</span></h3>
+                    </div>
+                </div>
+                <hr class="card-divider">
+                <div class="profile-body">
+                    <p class="story-text"><strong>The Origin Story:</strong> [I chose IT as it was my other option because i have a background knowledge in ICT where the IT course began to have my attention as an other option and began to enhance my skills.]</p>
+                    <p class="hobbies-tags"><span>#Gaming</span> <span>#CodeCrafting</span> <span>#FutureTeacher/Designer</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">Forging Capabilities</h2>
+        <div class="skills-grid">
+            <div class="glass-card skill-card" data-tilt>
+                <div class="card-glow"></div>
+                <i class="fab fa-html5 skill-icon HTML"></i>
+                <h3>Frontend Architecture</h3>
+                <p>HTML5, CSS3, & Modern UI Layouts</p>
+                <div class="skill-bar"><div class="progress" style="width: 85%"></div></div>
+            </div>
+            <div class="glass-card skill-card" data-tilt>
+                <div class="card-glow"></div>
+                <i class="fab fa-js skill-icon JS"></i>
+                <h3>Dynamic Logic</h3>
+                <p>JavaScript, ES6+, DOM Manipulation</p>
+                <div class="skill-bar"><div class="progress" style="width: 60%"></div></div>
+            </div>
+            <div class="glass-card skill-card" data-tilt>
+                <div class="card-glow"></div>
+                <i class="fas fa-cubes skill-icon NET"></i>
+                <h3>Backend Systems</h3>
+                <p>C#, .NET WinForms, OOP Applications</p>
+                <div class="skill-bar"><div class="progress" style="width: 70%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="goals" class="section">
+        <h2 class="section-title">Future Vector</h2>
+        <div class="goals-container">
+            <div class="glass-card goal-card">
+                <h3><i class="fas fa-space-shuttle"></i> Tech Horizon</h3>
+                <p>Eager to conquer advanced Javascript frameworks (React/Next.js), Node.js ecosystems, and scalable cloud databases.</p>
+            </div>
+            <div class="glass-card goal-card">
+                <h3><i class="fas fa-crosshairs"></i> Target Career</h3>
+                <p>Aiming squarely for a Full-Stack Developer position where I can engineer seamless user journeys from UI to Database.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Establish Connection</h2>
+        <div class="contact-wrapper">
+            <div class="glass-card contact-form-card">
+                <form class="interactive-form">
+                    <div class="input-group">
+                        <input type="text" required placeholder=" ">
+                        <label>Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" required placeholder=" ">
+                        <label>Your Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea required placeholder=" " rows="4"></textarea>
+                        <label>Transmission Message</label>
+                    </div>
+                    <button type="submit" class="neon-btn">Send Transmission</button>
+                </form>
+            </div>
+
+            <div class="terminal-card">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="terminal-title">system_info.sh</span>
+                </div>
+                <div class="terminal-body">
+                    <p><span class="t-purple">guest@portfolio:~$</span> fetch social_networks</p>
+                    <p class="t-cyan">&gt; Fetching profile endpoints...</p>
+                    <ul class="terminal-links">
+                        <li><a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> github/profile</a></li>
+                        <li><a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook"></i> facebook/connect</a></li>
+                        <li><a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i> instagram/feed</a></li>
+                    </ul>
+                    <p><span class="t-purple">guest@portfolio:~$</span> <span class="cursor-blink">_</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Crafted by [Rayan Hussin]. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
